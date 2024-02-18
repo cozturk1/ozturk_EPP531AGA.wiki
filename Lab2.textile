@@ -1,0 +1,3 @@
+spack load diamond@2.0.4
+diamond makedb --in zebrafish.1.protein.faa -d zebrafish
+diamond blastp --query mgProteome.fasta --db zebrafish.1.protein.faa --out zebra-mgdiamondblast.txt
