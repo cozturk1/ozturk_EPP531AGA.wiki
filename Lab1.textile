@@ -20,4 +20,3 @@ cut -f 1-4 mgGenes.txt | grep - > minus_genes.txt
 cat mgGenes.txt | grep + | wc -l
 cat mgGenes.txt | grep - | wc -l
 head -n 250 mgGenes.txt
-
