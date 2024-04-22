@@ -1,5 +1,5 @@
     spack load star@2.7.6a
-    
+
     STAR \
         --runMode genomeGenerate \
         --genomeDir /pickett_sphinx/projects/EPP531_AGA/ozturk/rnaseq/library/hap1 \
