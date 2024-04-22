@@ -1,0 +1,12 @@
+    spack load star@2.7.6a
+
+    STAR \
+        --genomeDir /pickett_sphinx/projects/EPP531_AGA/ozturk/rnaseq/library/hap1\
+        --readFilesIn /pickett_sphinx/projects/EPP531_AGA/ozturk/rnaseq/ERR706845_1.fastq.gz /pickett_sphinx/projects/EPP531_AGA/ozturk/rnaseq/ERR706845_2.fastq.gz \
+        --readFilesCommand zcat \
+        --outFileNamePrefix /pickett_sphinx/projects/EPP531_AGA/ozturk/rnaseq/star_alignment/ERR706845/Redbud_Hap1-rna_ \
+        --outSAMtype BAM SortedByCoordinate \
+        --outSAMstrandField intronMotif \
+        --limitBAMsortRAM 107374182400 \
+        --runThreadN 10 \
+
